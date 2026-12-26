@@ -1,0 +1,13 @@
+[Unit]
+Description=Daily Check
+[Service]
+Type=oneshot
+ExecStart=/home/mahdi/systemd/system/notify.sh
+StandardOutput=append:/var/log/serverHealth.log
+StandardError=append:/var/log/serverHealth.log
+
+
+
+
+
+
